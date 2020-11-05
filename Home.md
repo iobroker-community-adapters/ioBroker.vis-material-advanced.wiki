@@ -1,3 +1,3 @@
 Welcome to the ioBroker.vis-material-advanced wiki!
 
-[Properties]
+[Property Description](https://github.com/iobroker-community-adapters/ioBroker.vis-material-advanced/wiki/Properties)
